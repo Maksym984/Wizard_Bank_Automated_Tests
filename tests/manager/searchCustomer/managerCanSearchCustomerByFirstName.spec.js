@@ -29,14 +29,7 @@ test.beforeEach(async ({ page }) => {
   await customerPage.lastNameFieldFill(lastName);
   await customerPage.postCodeFieldFill(postCode);
   await customerPage.AddCustomerButtonClick();
-  /* 
-  Pre-conditons:
-  1. Open Add Customer page.
-  2. Fill the First Name.  
-  3. Fill the Last Name.
-  4. Fill the Postal Code.
-  5. Click [Add Customer].
-  */
+ 
 
 });
 
@@ -53,13 +46,4 @@ test('Assert manager can search customer by First Name', async ({ page }) => {
   await listPage.userTableContain(fullName);
   await listPage.userTableHasOnlyOneRow();
 
-
-
-  /* 
-  Test:
-  1. Open Customers page.
-  2. Fill the firstName to the search field
-  3. Assert customer row is present in the table. 
-  4. Assert no other rows is present in the table.
-  */
 });
